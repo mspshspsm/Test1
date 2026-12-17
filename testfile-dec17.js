@@ -1,3 +1,14 @@
+/*
+Project Name: None
+Project ID: BZS0-PR1N-O4OG-AKJ8
+Property of mspshspsm
+*/
+ env:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: C92MJR34qS4U@*!6QGgU12
+      POSTGRES_DB: playground_db
+      POSTGRES_HOST: localhost';
+
 username=blqbflae@synopsys.com
 password=av12bhbveqo7uvbelvvfa34
 Object.defineProperty(exports, "__esModule", ({ value: true }));
